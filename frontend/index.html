@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TN InternFair - CSR-Powered Fair Internship Ecosystem</title>
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="icon" href="assets/tn-logo.png" type="image/png">
+  <style>
+    /* Format 1: Solid Pill Label */
+    .format-1 {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+
+    /* Format 2: Transparent Pill Label */
+    .format-2 {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #FCD34D;
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+
+    /* Dark background for Format 2 on white background to keep it visible */
+    .format-2.dark-text {
+      background: rgba(30, 64, 175, 0.08);
+      border: 1px solid rgba(30, 64, 175, 0.2);
+      color: #1E40AF;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .hero-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px 40px;
+      z-index: 10;
+    }
+
+    .login-row {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .login-row .portal-card {
+      flex: 1;
+      min-width: 280px;
+      max-width: 350px;
+    }
+  </style>
+</head>
+
+<body class="theme-student">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="particles" class="hero-canvas"></canvas>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="assets/tn-logo.png" alt="TN Govt Logo" class="tn-logo">
+        <div>
+          <div class="nav-logo-text">TN InternFair</div>
+          <div class="nav-logo-sub">Government of Tamil Nadu</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#" class="nav-link-top">Home</a>
+        <a href="#features" class="nav-link-top">Features</a>
+        <a href="#how" class="nav-link-top">How it Works</a>
+        <a href="#why" class="nav-link-top">Why Us</a>
+        <a href="login.html" class="nav-link-top"
+          style="color: white; background: rgba(255,255,255,0.2); padding: 8px 20px; border-radius: 8px; margin-left: 10px;">Login</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <!-- 2. TN Internfair -->
+      <h1 class="hero-title">TN <span>InternFair</span></h1>
+
+      <!-- 3. Thirukural -->
+      <p class="kural-text" style="color: #FACC15; font-size: 20px; font-weight: 600; letter-spacing: 0.5px;">
+        “கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.”
+      </p>
+
+      <!-- 4. Tamil explanation line -->
+      <p class="kural-sub" style="font-size: 16px; color: rgba(255, 255, 255, 0.85); font-weight: 500;">
+        உழைப்பிற்கு உரிய மதிப்பு. திறமைக்கு நேர்மையான சம்பளம்.
+      </p>
+
+      <!-- 5. CSR Powered line -->
+      <p class="hero-subtitle">CSR-Powered Fair Internship Ecosystem</p>
+
+      <!-- 6. Four login buttons -->
+      <div class="hero-buttons">
+        <a href="student/login.html" class="hero-btn student-btn">👨‍🎓 I'm a Student <span>→</span></a>
+        <a href="company/login.html" class="hero-btn company-btn">🏢 I'm a Company <span>→</span></a>
+        <a href="government/login.html" class="hero-btn gov-btn">🏛️ Government <span>→</span></a>
+        <a href="mentor/login.html" class="hero-btn mentor-btn">👨‍🏫 I'm a Mentor <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY FEATURES SECTION -->
+  <section class="section features-box" id="features" style="background: white; border-bottom: 1px solid #f1f5f9;">
+    <div style="text-align:center;max-width:800px;margin:0 auto 48px;">
+      <div class="format-1" style="background: #E0E7FF; color: #1D4ED8;">✨ Key Features</div>
+      <br>
+      <p class="section-subheading strong-subheading">
+        Built for Transparency & Fairness
+      </p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>Get Paid During Evaluation</h3>
+        <p>Students receive evaluation rewards powered by CSR funds regardless of hiring outcome.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤖</div>
+        <h3>AI-Fair Assessment</h3>
+        <p>Bias-free evaluation using multi-agent CrewAI systems focused solely on technical output.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏛️</div>
+        <h3>Government Verified</h3>
+        <p>Official integration with Naan Mudhalvan portal for authentic identity and data.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔗</div>
+        <h3>Blockchain Transparent</h3>
+        <p>Immutable ledger records every transaction, ensuring complete auditability by the state.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS SECTION -->
+  <section class="section how-section" id="how" style="background: white; border-bottom: 1px solid #f1f5f9;">
+    <div
+      style="text-align:center; max-width:1000px; margin:0 auto 56px; display: flex; flex-direction: column; align-items: center;">
+      <div class="format-1" style="background: #FDF2F2; color: #991B1B;">🔄 How It Works</div>
+      <p class="section-subheading strong-subheading" style="margin-top: 24px; margin-bottom: 0;">
+        A transparent, AI-powered, CSR-funded pipeline that compensates students fairly at every step.
+      </p>
+    </div>
+    <div class="steps-container">
+      <div class="steps-connector"></div>
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-icon-wrap">💼</div>
+        <h3>Company Posts Task</h3>
+        <p>Company deposits CSR funds and creates an evaluation task with disclosed stipend info</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-icon-wrap">💻</div>
+        <h3>Student Submits</h3>
+        <p>Students browse tasks, code/design their submissions, and apply through Naan Mudhalvan</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-icon-wrap">🤖</div>
+        <h3>AI Evaluates Fairly</h3>
+        <p>Multi-agent CrewAI system evaluates code quality, originality, and skill match without bias</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-icon-wrap">💳</div>
+        <h3>Payment Released</h3>
+        <p>CSR escrow releases payment instantly to student wallet regardless of hiring outcome</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- WHY CHOOSE US SECTION -->
+  <section class="section why-section" id="why" style="background: #F8FAFC;">
+    <div
+      style="text-align:center; max-width:1000px; margin:0 auto 56px; display: flex; flex-direction: column; align-items: center;">
+      <div class="format-1" style="background: #FEF3C7; color: #92400E;">🎯 Why to Choose Us</div>
+      <p class="section-subheading strong-subheading" style="margin-top: 24px; margin-bottom: 0;">
+        Every feature designed to ensure transparency, fairness, and accountability.
+      </p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#EFF6FF;">🔗</div>
+        <h3>Blockchain Transparency</h3>
+        <p>Every payment recorded on an immutable ledger. Government can audit any transaction anytime.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#ECFDF5;">⚖️</div>
+        <h3>AI Bias-Free Evaluation</h3>
+        <p>CrewAI multi-agent system evaluates only skills and code quality, blind to college name or gender.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#F0FDF4;">🏛️</div>
+        <h3>Government Verified</h3>
+        <p>Integrated with Naan Mudhalvan and tnprivatejobs.tn.gov.in for authentic identity verification.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#FFFBEB;">🚀</div>
+        <h3>Startup Friendly</h3>
+        <p>Even small startups can participate with minimal CSR requirements. CSR credits for participation.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#FEF2F2;">💰</div>
+        <h3>Guaranteed Payment</h3>
+        <p>CSR funds locked in escrow before task starts. Students get paid even if not hired.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#F5F3FF;">📋</div>
+        <h3>Stipend Disclosed Upfront</h3>
+        <p>Companies must disclose internship stipend before posting. Zero hidden information policy.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#FFF7ED;">🎯</div>
+        <h3>Skill Readiness Index</h3>
+        <p>Get a government-verified skill score based on actual output, not just degrees or certificates.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon-wrap" style="background:#F0FDFA;">📈</div>
+        <h3>Career Growth Pipeline</h3>
+        <p>Top performers are directly recommended to partner corporations for full-time job roles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTICS - LIVE IMPACT -->
+  <section class="section stats-section" id="stats">
+    <div style="text-align:center;margin-bottom:64px;">
+      <div class="format-2 dark-text">📊 Live Impact</div>
+      <h2 class="section-heading" style="margin-top: 16px;">
+        Real
+        Numbers, Real Impact</h2>
+      <p style="font-size:17px;color:#64748B;margin-top:12px;">Updated in real-time across Tamil Nadu</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number" data-target="2500000" data-prefix="₹">₹0</div>
+        <div class="stat-name">CSR Funds Utilized</div>
+        <div class="stat-subtext">from 156 companies</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="1247">0</div>
+        <div class="stat-name">Students Compensated</div>
+        <div class="stat-subtext">across 33 districts</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="156">0</div>
+        <div class="stat-name">Active Companies</div>
+        <div class="stat-subtext">corporates + startups</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="1850000" data-prefix="₹">₹0</div>
+        <div class="stat-name">Exploitation Prevented</div>
+        <div class="stat-subtext">⭐ Key Impact Metric</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- READY TO TRANSFORM SECTION -->
+  <section class="section" style="background:linear-gradient(135deg,#1E40AF,#059669);text-align:center;">
+    <div class="format-2">Ready to Transform</div>
+    <h2
+      style="font-family:'Syne',sans-serif;font-size:clamp(32px,5vw,52px);font-weight:800;color:white;margin-bottom:48px; margin-top: 16px;">
+      Join Tamil Nadu's Fairest Internship Ecosystem</h2>
+
+    <div class="login-row">
+      <!-- Student -->
+      <a href="student/login.html" class="portal-card student">
+        <div class="portal-icon">👨‍🎓</div>
+        <h3>Student</h3>
+        <p>Apply for fair internships, complete AI-assessed tasks, and earn CSR-powered stipends.</p>
+      </a>
+
+      <!-- Company -->
+      <a href="company/login.html" class="portal-card company">
+        <div class="portal-icon">🏢</div>
+        <h3>Company</h3>
+        <p>Post evaluation tasks, discover top talent biased-free, and manage CSR internship funds.</p>
+      </a>
+
+      <!-- Mentor -->
+      <a href="mentor/login.html" class="portal-card mentor">
+        <div class="portal-icon">👨‍🏫</div>
+        <h3>Mentor</h3>
+        <p>Guide interns as a verified professional and earn CSR-based honorarium for expert reviews.</p>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <!--<footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="brand-name"><img src="assets/tn-logo.png"
+            style="height: 24px; vertical-align: middle; margin-right: 8px;"> TN InternFair</div>
+        <div class="brand-sub">CSR-Powered Fair Internship Ecosystem</div>
+      </div>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <div class="footer-gov">
+        🏛️ Integrated with tnprivatejobs.tn.gov.in
+      </div>
+    </div>
+  </footer>-->
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container"></div>
+
+  <script>
+    // Particle animation
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    const particles = [];
+    for (let i = 0; i < 80; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2 + 0.5,
+        dx: (Math.random() - 0.5) * 0.5,
+        dy: (Math.random() - 0.5) * 0.5,
+        alpha: Math.random() * 0.5 + 0.1
+      });
+    }
+
+    function drawParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255,255,255,${p.alpha})`;
+        ctx.fill();
+        p.x += p.dx; p.y += p.dy;
+        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+      });
+      requestAnimationFrame(drawParticles);
+    }
+    drawParticles();
+
+    window.addEventListener('resize', () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    });
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 100);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.why-card, .feature-card, .stat-item, .portal-card, .step').forEach(el => {
+      el.classList.add('reveal-anim');
+      observer.observe(el);
+    });
+
+    // Counter animation
+    function formatNumber(n, prefix) {
+      if (n >= 100000) return (prefix || '') + (n / 100000).toFixed(0) + ' L';
+      if (n >= 1000) return (prefix || '') + (n / 1000).toFixed(0) + 'K';
+      return (prefix || '') + n.toLocaleString('en-IN');
+    }
+
+    function animateCounter(el, target, prefix) {
+      let start = 0;
+      const duration = 2500;
+      const startTime = performance.now();
+      function update(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.floor(eased * target);
+        el.textContent = formatNumber(current, prefix);
+        if (progress < 1) requestAnimationFrame(update);
+        else el.textContent = formatNumber(target, prefix);
+      }
+      requestAnimationFrame(update);
+    }
+
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          document.querySelectorAll('.stat-number[data-target]').forEach(el => {
+            const target = parseInt(el.dataset.target);
+            const prefix = el.dataset.prefix || '';
+            animateCounter(el, target, prefix);
+            delete el.dataset.target;
+          });
+          statsObserver.disconnect();
+        }
+      });
+    }, { threshold: 0.3 });
+    statsObserver.observe(document.querySelector('.stats-section'));
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+.env
+.venv/
+backend/venv311/
+__pycache__/
+*.pyc
+mongodb-data/
+db_output.txt
+mock_data_output.json
+antigravity-backend/
+{frontend/
+.DS_Store
